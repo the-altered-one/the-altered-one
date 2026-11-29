@@ -3,10 +3,7 @@
 </p>
 
 ## 😁 𝚂𝚝𝚞𝚏𝚏 𝚊𝚋𝚘𝚞𝚝 𝚖𝚎:
-- 💻 𝙸'𝚖 j𝚞𝚜𝚝 𝚊 𝚐𝚞𝚢, 𝚠𝚑𝚘'𝚜 𝚙𝚊𝚜𝚜𝚒𝚘𝚗𝚊𝚝𝚎 𝚊𝚋𝚘𝚞𝚝 𝙸𝚃, 𝚜𝚎𝚎𝚔𝚒𝚗𝚐 𝕔𝕙𝕒𝕟𝕘𝕖<br>
-- 💬 𝙲𝚊𝚗 𝚏𝚕𝚞𝚎𝚗𝚝𝚕𝚢 𝚜𝚙𝚎𝚊𝚔 𝚁𝚞𝚜𝚜𝚒𝚊𝚗 🇷🇺, 𝙴𝚗𝚐𝚕𝚒𝚜𝚑 🇺🇸, 𝚊𝚗𝚍 𝚊𝚖 𝚌𝚞𝚛𝚛𝚎𝚗𝚝𝚕𝚢 𝚕𝚎𝚊𝚛𝚗𝚒𝚗𝚐 𝚂𝚙𝚊𝚗𝚒𝚜𝚑 🇪🇸<br>
-- 🤝 𝚆𝚊𝚗𝚗𝚊 𝚌𝚑𝚊𝚝？𝚁𝚎𝚊𝚌𝚑 𝚖𝚎 𝚟𝚒𝚊: [M𝚊𝚒𝚕](drsniperwork@gmail.com) 𝚘𝚛 ![T𝚎𝚕𝚎𝚐𝚛𝚊𝚖](𝚑𝚝𝚝𝚙𝚜://𝚝.𝚖𝚎//altered_me)<br>
-- ⚙️ 𝙸'𝚖 𝚌𝚞𝚛𝚛𝚎𝚗𝚝𝚕𝚢 𝚠𝚘𝚛𝚔𝚒𝚗𝚐 𝚘𝚗 [` 𝙰𝚕𝚝𝚎𝚛𝚎𝚍 𝚁𝚘𝚕𝚕 𝚅𝚃𝚃 `](https://alteredroll.com) 👀
+I'm an aspiring Software Engineer with a passion of Web Design sprinkled on top. I am always seeking to improve and innovate. I am currently fluent in Russian and English, with Spanish soon to be added.
 
 ## 🤓 𝚂𝚝𝚞𝚏𝚏 𝙸'𝚖 𝚐𝚘𝚘𝚍 𝚊𝚝:
 [![My Skills](https://skillicons.dev/icons?i=cpp,arch,js,react,html,grafana,prometheus,notion,figma,cs,tailwind,ts,java,css,blender,docker&perline=8)](https://skillicons.dev)
@@ -20,8 +17,8 @@
 </a>
 
 ## 🤩 𝚂𝚝𝚞𝚏𝚏 𝙸'𝚖 𝚙𝚛𝚘𝚞𝚍 𝚘𝚏:
-<a href="https://github.com/the-altered-one/Simple_Search_Engine">
-  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=Simple_Search_Engine&theme=dark&card_width=350&title_color=E9F5DB&text_color=E9F5DB&icon_color=A8C686&border_color=E9F5DB&bg_color=475642&border_radius=8" />
+<a href="https://github.com/the-altered-one/Kosmetic-Github">
+  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=Kosmetic-Github&theme=dark&card_width=350&title_color=E9F5DB&text_color=E9F5DB&icon_color=A8C686&border_color=E9F5DB&bg_color=475642&border_radius=8" />
 </a>
 <a href="https://github.com/the-altered-one/Weather_Forecast">
   <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=Weather_Forecast&theme=dark&card_width=350&title_color=E9F5DB&text_color=E9F5DB&icon_color=A8C686&border_color=E9F5DB&bg_color=475642&langs_count=3&border_radius=8" />
