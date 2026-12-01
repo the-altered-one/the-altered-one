@@ -5,7 +5,7 @@
 
 <table>
   <tr>
-    <img src="./assets/Altered_Roll_Logo.png" width=100px align="left">
+    <img src="./assets/Altered_One_Spiral.png" width=100px align="left">
     <td>
       <ul>
         <li>The quote at the top is my motto for life - always improve 🤩</li>
