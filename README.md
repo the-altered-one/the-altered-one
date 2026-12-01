@@ -10,7 +10,7 @@
       <ul>
         <li>The quote at the top is my motto for life - always improve 🤩</li>
         <li>I am currently working on <a href="https://alteredroll.com">Altered Roll VTT</a> 👀</li>
-        <li>𝙸 𝚊𝚖 𝚏𝚕𝚞𝚎𝚗𝚝 𝚒𝚗 𝙴𝚗𝚐𝚕𝚒𝚜𝚑 🇺🇸 𝚊𝚗𝚍 𝚁𝚞𝚜𝚜𝚒𝚊𝚗 🇷🇺, 𝚠𝚒𝚝𝚑 𝚂𝚙𝚊𝚗𝚒𝚜𝚑 🇪🇸 𝚜𝚘𝚘𝚗 𝚝𝚘 𝚋𝚎 𝚊𝚍𝚍𝚎𝚍 𝚝𝚘 𝚝𝚑𝚎 𝚕𝚒𝚜𝚝.</li>
+        <li>I am fluent in English 🇺🇸 and Russian 🇷🇺, with Spanish 🇪🇸 soon to be added to the list.</li>
       </ul>
     </td>
   </tr>
