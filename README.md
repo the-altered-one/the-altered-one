@@ -1,7 +1,7 @@
 ![](https://capsule-render.vercel.app/api?type=blur&height=300&color=color%3D0%3ACFE189%2C100%3Aa0eba7&section=header&reversal=false&text=%F0%9D%94%B8%F0%9D%95%95+%F0%9D%95%9E%F0%9D%95%96%F0%9D%95%9D%F0%9D%95%9A%F0%9D%95%A0%F0%9D%95%A3%F0%9D%95%92&textBg=false&fontColor=F8F8F8&fontSize=70&fontAlign=48&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&desc=-+%F0%9D%9A%9D%F0%9D%9A%98%F0%9D%9A%A0%F0%9D%9A%8A%F0%9D%9A%9B%F0%9D%9A%8D%F0%9D%9A%9C+%F0%9D%9A%8B%F0%9D%9A%8E%F0%9D%9A%9D%F0%9D%9A%9D%F0%9D%9A%8E%F0%9D%9A%9B+%F0%9D%9A%9D%F0%9D%9A%91%F0%9D%9A%92%F0%9D%9A%97%F0%9D%9A%90%F0%9D%9A%9C+%5B%F0%9D%9A%95%F0%9D%9A%8A%F0%9D%9A%9D%F0%9D%9A%92%F0%9D%9A%97%5D&descSize=20&descAlign=64&descAlignY=64)
 
 <h1 align="left">𝙷𝚎𝚢, 𝙸'𝚖 𝙰𝚕𝚎𝚡 👋</h1>
-<p align="left">I'm a𝚗 𝚊𝚜𝚙𝚒𝚛𝚒𝚗𝚐 <b>𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛</b> 𝚠𝚒𝚝𝚑 𝚊 𝚙𝚊𝚜𝚜𝚒𝚘𝚗 𝚘𝚏 <b>UI/UX 𝙳𝚎𝚜𝚒𝚐𝚗</b> 𝚜𝚙𝚛𝚒𝚗𝚔𝚕𝚎𝚍 𝚘𝚗 𝚝𝚘𝚙.
+<p align="left">𝙸'𝚖 𝚊𝚗 𝚊𝚜𝚙𝚒𝚛𝚒𝚗𝚐 <b>𝚂𝚘𝚏𝚝𝚠𝚊𝚛𝚎 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛</b> 𝚠𝚒𝚝𝚑 𝚊 𝚙𝚊𝚜𝚜𝚒𝚘𝚗 𝚘𝚏 <b>𝚄𝙸/𝚄𝚇 𝙳𝚎𝚜𝚒𝚐𝚗</b> 𝚜𝚙𝚛𝚒𝚗𝚌𝚔𝚕𝚎𝚍 𝚘𝚗 𝚝𝚘𝚙.
 
 <table>
   <tr>
@@ -28,10 +28,10 @@
 <h2>𝚂𝚘𝚖𝚎 𝚘𝚏 𝚖𝚢 𝚜𝚝𝚊𝚝𝚜:</h2>
 
 <a href="https://github.com/the-altered-one/the-altered-one">
-  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/top-langs/?username=the-altered-one&hide=html&theme=dark&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&bg_color=4f6f5b&border_color=e5f9ed&langs_count=3&border_radius=8" />
+  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/top-langs/?username=the-altered-one&hide=html&theme=dark&hide_title=true&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&bg_color=4f6f5b&border_color=e5f9ed&langs_count=4&border_radius=8" />
 </a>
 <a href="https://github.com/the-altered-one/the-altered-one">
-  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api?username=the-altered-one&hide=issues&show=prs_merged_percentage&rank_icon=github&show_icons=true&line_height=27&count_private=true&custom_title=My%20Other%20Important%20Stats&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&bg_color=4f6f5b&border_radius=8&border_color=e5f9ed&include_all_commits=true" alt="Alex's GitHub Stats" >
+  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api?username=the-altered-one&hide=issues&show=prs_merged_percentage,all_time_contribs,contributions&rank_icon=github&show_icons=true&line_height=27&count_private=true&hide_title=true&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&bg_color=4f6f5b&border_radius=8&border_color=e5f9ed&include_all_commits=true" alt="Alex's GitHub Stats" >
 </a>
 
 <div align="right">
