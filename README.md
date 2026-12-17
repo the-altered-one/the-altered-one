@@ -42,11 +42,18 @@
   <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=Kosmetic-Github&theme=dark&card_width=350&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&border_color=e5f9ed&bg_color=4f6f5b&border_radius=8" />
 </a>
 <a href="https://github.com/the-altered-one/Weather_Forecast">
-  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=Weather_Forecast&theme=dark&card_width=350&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&border_color=e5f9ed&bg_color=4f6f5b&langs_count=3&border_radius=8" />
+  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=Deja_Brew&theme=dark&card_width=350&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&border_color=e5f9ed&bg_color=4f6f5b&langs_count=3&border_radius=8" />
 </a>
 <br>
 <a href="https://github.com/the-altered-one/OOP_C_SHARP">
   <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=OOP_C_SHARP&theme=dark&card_width=350&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&border_color=e5f9ed&bg_color=4f6f5b&border_radius=8" />
+</a>
+<a href="https://github.com/the-altered-one/ATM_Software">
+  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=Weather_Forecast&theme=dark&card_width=350&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&border_color=e5f9ed&bg_color=4f6f5b&border_radius=8" />
+</a>
+<br>
+<a href="https://github.com/the-altered-one/OOP_C_SHARP">
+  <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=Simple_Search_Engine&theme=dark&card_width=350&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&border_color=e5f9ed&bg_color=4f6f5b&border_radius=8" />
 </a>
 <a href="https://github.com/the-altered-one/ATM_Software">
   <img align="center" src="https://github-stats-extended-nine-theta.vercel.app/api/pin/?username=the-altered-one&repo=ATM_Software&theme=dark&card_width=350&title_color=e5f9ed&text_color=e5f9ed&icon_color=b6f5c0&border_color=e5f9ed&bg_color=4f6f5b&border_radius=8" />
